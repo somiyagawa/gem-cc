@@ -1,0 +1,20 @@
+const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args:['--no-sandbox'] });
+  const errors = [];
+  let page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+  page.on('pageerror', e => errors.push('desktop: '+e.message));
+  await page.goto('file:///home/claude/gem-site/index.html');
+  await page.waitForTimeout(1200);
+  await page.screenshot({ path: 'shot2-hero.png' });
+  await page.locator('#venue').scrollIntoViewIfNeeded(); await page.waitForTimeout(300);
+  await page.screenshot({ path: 'shot2-venue.png' });
+  await page.close();
+  page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  page.on('pageerror', e => errors.push('mobile: '+e.message));
+  await page.goto('file:///home/claude/gem-site/index.html');
+  await page.waitForTimeout(1000);
+  await page.screenshot({ path: 'shot2-mobile.png' });
+  await browser.close();
+  console.log('JS errors:', errors.length ? errors : 'none');
+})();

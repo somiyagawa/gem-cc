@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEM-GHUB Symposium 2026 — Egypt-Japan: Two Decades of Cooperation</title>
+<meta name="description" content="GEM-GHUB Symposium 2026, 'Egypt-Japan: Two Decades of Cooperation'. August 30 – September 1, 2026, Grand Egyptian Museum &amp; GEM Conservation Centre (GEM-CC), Giza. Advance registration required.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23493f40'/%3E%3Cpath d='M32 12 L56 52 L8 52 Z' fill='%23ea7201'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brown-950:#332c2d;
+  --brown-900:#3e3637;
+  --brown-800:#493f40;
+  --brown-700:#5a4c44;
+  --brown-600:#6a5343;
+  --tan:#a98b6d;
+  --orange:#ea7201;
+  --orange-soft:#f5a54b;
+  --cream:#f5efe4;
+  --paper:#fdfbf7;
+  --ink:#3a3334;
+  --ink-soft:#6e6360;
+  --line:#e4dbcc;
+  --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'PT Sans',-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--orange);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* ---------- Navigation ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(58,50,51,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.02rem;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{width:26px;height:26px;flex:none}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 13px;color:#e8ddd2;font-size:.93rem;font-weight:700;letter-spacing:.04em;border-radius:8px;text-decoration:none}
+.nav-links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav-links a.cta{background:var(--orange);color:#fff;margin-left:6px}
+.nav-links a.cta:hover{background:var(--orange-soft)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.nav-toggle span{display:block;width:22px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:.25s}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:var(--brown-900) url('{{HERO}}') center 30%/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,44,45,.5) 0%,rgba(51,44,45,.22) 32%,rgba(51,44,45,.86) 74%,rgba(51,44,45,.97) 100%)}
+.hero-content{position:relative;z-index:2;width:100%;max-width:1080px;margin:0 auto;padding:150px 24px 64px}
+.kicker{display:inline-block;color:var(--orange-soft);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.85rem;margin-bottom:14px;text-shadow:0 1px 10px rgba(40,32,30,.85),0 0 2px rgba(40,32,30,.9)}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.08;color:#fff;letter-spacing:.02em;text-transform:uppercase;text-shadow:0 2px 16px rgba(40,32,30,.6)}
+.hero h2{font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--orange);font-weight:700;margin-top:12px;letter-spacing:.02em;text-shadow:0 1px 12px rgba(40,32,30,.85),0 0 2px rgba(40,32,30,.9)}
+.hero p.tagline{color:#e9dfd4;max-width:620px;margin-top:14px;font-size:1.04rem;text-shadow:0 1px 10px rgba(40,32,30,.8)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chip{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;padding:9px 16px;border-radius:999px;font-size:.94rem;font-weight:700;letter-spacing:.02em}
+.chip svg{width:16px;height:16px;flex:none;stroke:var(--orange-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:10px;font-weight:700;font-size:1rem;letter-spacing:.03em;text-decoration:none;transition:.2s;border:2px solid transparent}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-soft)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- Fact ribbon ---------- */
+.ribbon{background:var(--brown-800);color:#fff;border-top:3px solid var(--orange)}
+.ribbon-grid{max-width:1080px;margin:0 auto;padding:26px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.fact{display:flex;gap:14px;align-items:flex-start}
+.fact svg{width:26px;height:26px;flex:none;stroke:var(--orange-soft);margin-top:3px}
+.fact b{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:3px}
+.fact span{color:#f0e8dd;font-size:.97rem;line-height:1.45}
+
+/* ---------- Sections ---------- */
+section{padding:78px 0}
+.section-head{margin-bottom:38px}
+.eyebrow{color:var(--orange);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.82rem}
+.section-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--brown-800);margin-top:6px;letter-spacing:.01em}
+.section-head p.sub{color:var(--ink-soft);margin-top:10px;max-width:760px}
+.lead{font-size:1.06rem;max-width:820px;color:var(--ink)}
+.lead + .lead{margin-top:16px}
+
+/* About cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 2px 10px rgba(73,63,64,.05)}
+.card .num{font-family:'PT Sans Narrow',sans-serif;font-size:2rem;font-weight:700;color:var(--orange);line-height:1}
+.card h3{color:var(--brown-800);font-size:1.08rem;margin:10px 0 8px}
+.card p{color:var(--ink-soft);font-size:.95rem}
+
+/* ---------- Program ---------- */
+#program{background:var(--cream)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.tab-btn{flex:1;min-width:180px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;cursor:pointer;text-align:left;font-family:inherit;transition:.18s}
+.tab-btn small{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.tab-btn strong{display:block;font-size:1.06rem;color:var(--brown-800);margin-top:2px}
+.tab-btn em{display:block;font-style:normal;font-size:.85rem;color:var(--ink-soft);margin-top:2px}
+.tab-btn:hover{border-color:var(--tan)}
+.tab-btn[aria-selected="true"]{background:var(--brown-800);border-color:var(--brown-800)}
+.tab-btn[aria-selected="true"] small{color:var(--orange-soft)}
+.tab-btn[aria-selected="true"] strong{color:#fff}
+.tab-btn[aria-selected="true"] em{color:#d8cec4}
+.day-panel{display:none;animation:fade .35s ease}
+.day-panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.day-venue{display:flex;align-items:center;gap:9px;color:var(--brown-700);font-weight:700;margin-bottom:18px;font-size:.98rem}
+.day-venue svg{width:17px;height:17px;stroke:var(--orange)}
+.sched{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 12px rgba(73,63,64,.06)}
+.sess{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:var(--brown-800);color:#fff;padding:14px 22px}
+.sess .s-title{font-weight:700;font-size:1.0rem;letter-spacing:.02em}
+.sess .s-title span{color:var(--orange-soft);margin-right:10px;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
+.chair{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 13px;font-size:.82rem;letter-spacing:.03em;white-space:nowrap}
+.chair b{color:var(--orange-soft);font-weight:700}
+.row{display:grid;grid-template-columns:118px 1fr;gap:6px 18px;padding:15px 22px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row:hover{background:#faf6ee}
+.time{font-family:'PT Sans Narrow',sans-serif;font-weight:700;color:var(--brown-600);font-size:1.02rem;letter-spacing:.02em;padding-top:1px}
+.what .t{font-weight:700;color:var(--ink);font-size:.99rem;line-height:1.45}
+.what .sp{color:var(--orange);font-size:.9rem;font-weight:700;margin-top:2px;letter-spacing:.02em}
+.tag{display:inline-block;background:var(--cream);border:1px solid var(--line);color:var(--brown-600);border-radius:6px;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;margin-right:8px;vertical-align:2px}
+.row.break{background:var(--cream);grid-template-columns:118px 1fr}
+.row.break .what .t{color:var(--brown-600);font-style:italic;font-weight:700}
+.row.reg .what .t{color:var(--brown-600);font-weight:700}
+.note{color:var(--ink-soft);font-size:.88rem;margin-top:3px}
+.print-hint{margin-top:16px;color:var(--ink-soft);font-size:.88rem}
+
+/* ---------- Venue ---------- */
+.venue-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.venue-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:var(--radius);padding:26px}
+.venue-card h3{color:var(--brown-800);font-size:1.12rem;margin-bottom:6px}
+.venue-card .when{color:var(--orange);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.venue-card p{color:var(--ink-soft);font-size:.96rem}
+.map-link{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-weight:700}
+
+/* ---------- Registration ---------- */
+#registration{background:var(--brown-800);color:#fff}
+#registration .eyebrow{color:var(--orange-soft)}
+#registration h2{color:#fff}
+#registration p{color:#eee4d8;max-width:720px}
+.reg-box{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.email-pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);border-radius:10px;padding:12px 20px;color:#fff;font-size:1.02rem;letter-spacing:.02em}
+.email-pill svg{width:18px;height:18px;stroke:var(--orange-soft)}
+.reg-note{margin-top:22px;font-size:.92rem;color:#d8cec4 !important}
+
+/* ---------- Poster ---------- */
+.poster-wrap{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:44px;align-items:center}
+.poster-img{border-radius:var(--radius);box-shadow:0 14px 40px rgba(58,50,51,.28);border:1px solid var(--line)}
+.poster-side h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--brown-800);margin-top:6px}
+.poster-side p{color:var(--ink-soft);margin-top:12px;max-width:480px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--brown-950);color:#cfc4ba;padding:44px 0 34px;font-size:.92rem}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-start}
+footer .f-title{color:#fff;font-weight:700;font-size:1.02rem;letter-spacing:.03em}
+footer .f-sub{color:var(--orange-soft);margin-top:3px}
+footer .org{margin-top:8px}
+footer a{color:var(--orange-soft)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:18px;font-size:.82rem;color:#9b8f88}
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px){
+  .ribbon-grid{grid-template-columns:1fr;gap:18px;padding:22px 24px}
+  .card-grid{grid-template-columns:1fr}
+  .venue-grid{grid-template-columns:1fr}
+  .poster-wrap{grid-template-columns:1fr;gap:30px}
+  .poster-img{max-width:420px}
+  section{padding:58px 0}
+}
+@media (max-width:760px){
+  .nav-toggle{display:block}
+  .nav-links{position:absolute;top:62px;left:0;right:0;background:var(--brown-950);flex-direction:column;padding:10px 16px 16px;display:none;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px}
+  .nav-links a.cta{margin-left:0;text-align:center}
+  .hero{min-height:72vh}
+  .hero-content{padding-top:120px}
+  .row{grid-template-columns:1fr;gap:2px}
+  .time{font-size:.92rem}
+  .time:empty{display:none}
+  .sess{padding:13px 16px}
+  .row{padding:13px 16px}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .nav,.hero-actions,.nav-toggle,.tabs,.print-hint,.map-link{display:none !important}
+  .hero{min-height:auto;background:#fff !important}
+  .hero::after{display:none}
+  .hero h1,.hero h2,.hero .kicker,.hero p.tagline,.chip{color:#000 !important;border-color:#000}
+  .day-panel{display:block !important;page-break-before:always}
+  section{padding:24px 0}
+  #program{background:#fff}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<!-- ======= NAV ======= -->
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#ea7201"/><path d="M32 14 L54 50 L10 50 Z" fill="#fff"/></svg>
+      GEM-GHUB Symposium 2026
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#poster">Poster</a></li>
+      <li><a href="#registration" class="cta">Register</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ======= HERO ======= -->
+<header class="hero" id="top">
+  <div class="hero-content">
+    <span class="kicker">Grand Egyptian Museum &nbsp;·&nbsp; JICA</span>
+    <h1>GEM-GHUB Symposium 2026</h1>
+    <h2>Egypt–Japan: Two Decades of Cooperation</h2>
+    <p class="tagline">Celebrating twenty years of Egypt–Japan partnership in conservation science and museology at the Grand Egyptian Museum.</p>
+    <div class="hero-meta">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>August 30 – September 1, 2026</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Grand Egyptian Museum &amp; GEM-CC, Giza</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#program">View Program</a>
+      <a class="btn btn-ghost" href="#registration">Registration</a>
+    </div>
+  </div>
+</header>
+
+<!-- ======= FACT RIBBON ======= -->
+<div class="ribbon">
+  <div class="ribbon-grid">
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      <div><b>Dates</b><span>Sunday, August 30 – Tuesday, September 1, 2026</span></div>
+    </div>
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <div><b>Venues</b><span>Day 1: Pre-Function Area, GEM · Days 2–3: GEM Conservation Centre (GEM-CC)</span></div>
+    </div>
+    <div class="fact">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+      <div><b>Registration</b><span>Advance registration required — <a href="mailto:Gemtrainingcenter@gem.eg" style="color:var(--orange-soft)">Gemtrainingcenter@gem.eg</a></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======= ABOUT ======= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About the Symposium</span>
+      <h2>Two Decades of Egypt–Japan Cooperation</h2>
+    </div>
+    <p class="lead">The <strong>GEM-GHUB Symposium 2026 — Egypt-Japan: Two Decades of Cooperation</strong> celebrates twenty years of partnership between Egypt and Japan centred on the Grand Egyptian Museum (GEM) and its Conservation Centre (GEM-CC). Held under the JICA GEM-GHUB Project, the symposium reviews the achievements of the JICA GEM-CC Project (Phase I &amp; II, 2008–2016) and the GEM-JC Project (2016–2025), from the transportation and installation of ancient Egyptian artefacts to the scientific conservation of the museum's collections.</p>
+    <p class="lead">Sessions present the results of the Grand Egyptian Museum Joint Conservation Project: the wall paintings of the mastaba tomb of Sneferu-Ini-Ishetef, and the conservation of Tutankhamun's chariots, ritual beds, and textiles. The program also features a poster session and guided tours of the GEM-CC laboratories.</p>
+    <div class="card-grid">
+      <div class="card">
+        <span class="num">Day 1</span>
+        <h3>Opening &amp; Retrospective</h3>
+        <p>Opening ceremony at the GEM Pre-Function Area with remarks from GEM, the Embassy of Japan, and JICA, followed by an overview of two decades of joint conservation projects.</p>
+      </div>
+      <div class="card">
+        <span class="num">Day 2</span>
+        <h3>Wall Paintings &amp; Posters</h3>
+        <p>Scientific sessions at GEM-CC on the wall paintings of Sneferu-Ini-Ishetef, followed by the poster session and a pre-booked GEM-CC lab tour.</p>
+      </div>
+      <div class="card">
+        <span class="num">Day 3</span>
+        <h3>Tutankhamun Collections</h3>
+        <p>Sessions on the conservation of Tutankhamun's chariots and ritual beds, and of his textiles — from diagnosis and archaeometry to display, AR/VR reconstruction, and closing remarks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PROGRAM ======= -->
+<section id="program">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Program</span>
+      <h2>Symposium Program</h2>
+      <p class="sub">Three days of lectures, videos, poster presentations, and laboratory tours. Times are local (Egypt).</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Program days">
+      <button class="tab-btn" role="tab" id="tab-day1" aria-controls="day1" aria-selected="true" onclick="showDay('day1',this)">
+        <small>Day 1 · Sun</small><strong>August 30</strong><em>Pre-Function Area, GEM</em>
+      </button>
+      <button class="tab-btn" role="tab" id="tab-day2" aria-controls="day2" aria-selected="false" onclick="showDay('day2',this)">
+        <small>Day 2 · Mon</small><strong>August 31</strong><em>GEM-CC</em>
+      </button>
+      <button class="tab-btn" role="tab" id="tab-day3" aria-controls="day3" aria-selected="false" onclick="showDay('day3',this)">
+        <small>Day 3 · Tue</small><strong>September 1</strong><em>GEM-CC</em>
+      </button>
+    </div>
+
+    <!-- ---- DAY 1 ---- -->
+    <div class="day-panel active" id="day1" role="tabpanel" aria-labelledby="tab-day1">
+      <div class="day-venue"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sunday, August 30 — Pre-Function Area, Grand Egyptian Museum</div>
+      <div class="sched">
+        <div class="row reg"><div class="time">11:00–12:00</div><div class="what"><div class="t">Registration</div></div></div>
+        <div class="sess"><div class="s-title"><span>Opening</span></div><div class="chair">Chair: <b>Mohsen Saleh</b></div></div>
+        <div class="row"><div class="time">12:00–12:10</div><div class="what"><div class="t">Opening Remarks and Welcome</div><div class="sp">Ahmed Ghoneim</div></div></div>
+        <div class="row"><div class="time">12:10–12:20</div><div class="what"><div class="t">Congratulatory Remarks</div><div class="sp">H.E. Amb. Fumio Iwai</div></div></div>
+        <div class="row"><div class="time">12:20–12:30</div><div class="what"><div class="t">Congratulatory Remarks</div><div class="sp">ElTayeb Abbas</div></div></div>
+        <div class="row"><div class="time">12:30–12:40</div><div class="what"><div class="t">Remarks from JICA</div><div class="sp">Yo Ebisawa</div></div></div>
+        <div class="row"><div class="time"></div><div class="what"><div class="t"><span class="tag">Video</span>Introduction Video of GEM</div></div></div>
+        <div class="row"><div class="time">12:45–12:55</div><div class="what"><div class="t">Grand Egyptian Museum and GEM-GHUB Project: Expected Outcomes</div><div class="sp">Khaled Hassan</div></div></div>
+        <div class="row"><div class="time">12:55–13:05</div><div class="what"><div class="t">Egypt–Japan Symposia and the JICA GEM–GHUB Project</div><div class="sp">Yoko Taniguchi</div></div></div>
+        <div class="row"><div class="time">13:05–13:15</div><div class="what"><div class="t">The Achievements of the Grand Egyptian Museum Conservation Center</div><div class="sp">Hussein Kamal</div></div></div>
+        <div class="row"><div class="time">13:15–13:25</div><div class="what"><div class="t">JICA Grand Egyptian Museum Past Conservation Projects Overview</div><div class="sp">Mikio Nakamura</div></div></div>
+        <div class="row break"><div class="time">13:25–14:30</div><div class="what"><div class="t">Coffee Break</div></div></div>
+        <div class="sess"><div class="s-title"><span>Session 1</span>JICA The GEM-CC Project (Phase I, II 2008–2016) and GEM-JC Project (2016–2025)</div><div class="chair">Chair: <b>Hadeel Khalil</b></div></div>
+        <div class="row"><div class="time">14:30–14:40</div><div class="what"><div class="t"><span class="tag">Video</span>Introduction Video about GEM-CC</div></div></div>
+        <div class="row"><div class="time">14:40–15:00</div><div class="what"><div class="t">JICA Grand Egyptian Museum Conservation Center Projects from 2008 to 2016</div><div class="sp">Kaoru Suemori</div></div></div>
+        <div class="row"><div class="time">15:00–15:40</div><div class="what"><div class="t">Transportation and Installation of Ancient Egyptian Artefacts at the Grand Egyptian Museum: Experience from Egypt-Japan Cooperation</div><div class="sp">Eissa Zidan</div></div></div>
+      </div>
+    </div>
+
+    <!-- ---- DAY 2 ---- -->
+    <div class="day-panel" id="day2" role="tabpanel" aria-labelledby="tab-day2">
+      <div class="day-venue"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Monday, August 31 — GEM Conservation Centre (GEM-CC)</div>
+      <div class="sched">
+        <div class="row reg"><div class="time">9:30–10:30</div><div class="what"><div class="t">Registration</div></div></div>
+        <div class="sess"><div class="s-title"><span>Session 2</span>The Grand Egyptian Museum Joint Conservation Project — Wall Paintings</div><div class="chair">Chair: <b>Yoko Taniguchi</b></div></div>
+        <div class="row"><div class="time">10:30–10:40</div><div class="what"><div class="t">Introduction: The Mastaba Tomb of Sneferu-Ini-Ishetef</div><div class="sp">Akiko Nishisaka, Basem Gehad</div></div></div>
+        <div class="row"><div class="time">10:40–10:50</div><div class="what"><div class="t"><span class="tag">Video</span>The Wall Paintings of Sneferu-Ini-Ishetef — Technologies and Materials</div></div></div>
+        <div class="row"><div class="time">10:50–11:10</div><div class="what"><div class="t">Scientific Investigation Supporting the Conservation of the Wall Paintings of Sneferu-Ini-Ishetef</div><div class="sp">Hanan Mostafa</div></div></div>
+        <div class="row"><div class="time">11:10–11:30</div><div class="what"><div class="t">X-ray Radiographic Investigation of Construction Technology and Internal Structural Integrity in the Sneferu-Ini-Ishetef Wall Paintings</div><div class="sp">Somaya M. M. Al-Hindawey</div></div></div>
+        <div class="row"><div class="time">11:30–11:50</div><div class="what"><div class="t">From Conservation to Museum Redisplay: An Integrated Conservation and Display Strategy for the Dahshur Mud-Brick Wall Paintings</div><div class="sp">Mostafa Shehata Hassan</div></div></div>
+        <div class="row break"><div class="time">11:50–13:00</div><div class="what"><div class="t">Break</div></div></div>
+        <div class="row"><div class="time">13:00–14:30</div><div class="what"><div class="t">Poster Session</div></div></div>
+        <div class="row"><div class="time">14:30–15:30</div><div class="what"><div class="t">Pre-booked GEM-CC Lab Tour (Conducted in English)</div><div class="note">* Advance reservation required</div></div></div>
+      </div>
+    </div>
+
+    <!-- ---- DAY 3 ---- -->
+    <div class="day-panel" id="day3" role="tabpanel" aria-labelledby="tab-day3">
+      <div class="day-venue"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Tuesday, September 1 — GEM Conservation Centre (GEM-CC)</div>
+      <div class="sched">
+        <div class="sess"><div class="s-title"><span>Session 3</span>The Grand Egyptian Museum Joint Conservation Project — Tutankhamun's Chariots and Beds</div><div class="chair">Chair: <b>Yasushi Okada</b></div></div>
+        <div class="row"><div class="time">10:30–10:50</div><div class="what"><div class="t">Planning the Conservation of Tutankhamun's Chariots and Ritual Beds Prior to Their Transportation to the Grand Egyptian Museum (GEM)</div><div class="sp">Yasushi Okada</div></div></div>
+        <div class="row"><div class="time">10:50–11:10</div><div class="what"><div class="t">From Diagnosis to Intervention: The Role of X-Ray Radiography in Guiding Conservation Decisions for the Gilded Wooden Beds and Chariots of Tutankhamun</div><div class="sp">Mohamed Moustafa</div></div></div>
+        <div class="row"><div class="time">11:10–11:30</div><div class="what"><div class="t">Materials Characterization and Decorative Technologies of Tutankhamun's Chariots and Funerary Beds: An Integrated Archaeometric Approach</div><div class="sp">Ahmed Abdrabou</div></div></div>
+        <div class="row"><div class="time">11:30–11:50</div><div class="what"><div class="t">Conservation of Tutankhamun's Chariots and Ritual Beds: Challenges and Treatment Strategies</div><div class="sp">Gilan Mahmoud Sultan</div></div></div>
+        <div class="row"><div class="time">11:50–12:10</div><div class="what"><div class="t">The Role of Three-Dimensional Scanning in the Conservation of Museum Wooden Artifacts: A Case Study of Tutankhamun's Wooden Collection</div><div class="sp">Ahmed Adel Hussein, Amira Abd El-Hakim Hamdy</div></div></div>
+        <div class="row"><div class="time">12:10–12:20</div><div class="what"><div class="t"><span class="tag">Video</span>Behind the Scenes of the Tutankhamun Gallery — Contribution of Scientific Studies on Conserving the Objects on Display</div></div></div>
+        <div class="row break"><div class="time">12:20–13:30</div><div class="what"><div class="t">Break</div></div></div>
+        <div class="sess"><div class="s-title"><span>Session 4</span>The Grand Egyptian Museum Joint Conservation Project — Tutankhamun's Textiles</div><div class="chair">Chair: <b>Mie Ishii</b></div></div>
+        <div class="row"><div class="time">13:30–13:50</div><div class="what"><div class="t">Planning Ahead: Strategic Management and Conservation Methodologies for Transporting, Examining, Conserving and Displaying Tutankhamun's Textiles</div><div class="sp">Nagmeldeen Morshed Hamza</div></div></div>
+        <div class="row"><div class="time">13:50–14:10</div><div class="what"><div class="t">Tutankhamun's Textile Documentation, between Past and Present</div><div class="sp">Mohamad Ragab, Hasnaa Abdrabbo</div></div></div>
+        <div class="row"><div class="time">14:10–14:30</div><div class="what"><div class="t">An Integrated Approach to the Conservation and Display of Tutankhamun's Textiles</div><div class="sp">Sarah Ismael</div></div></div>
+        <div class="row"><div class="time">14:30–14:50</div><div class="what"><div class="t">AR/VR Image Reconstruction and Lifesize Costume Modeling of King Tutankhamun's Textiles</div><div class="sp">Mohamed Yosri, Enas Mohamed</div></div></div>
+        <div class="sess"><div class="s-title"><span>Closing</span></div></div>
+        <div class="row"><div class="time">15:00–15:10</div><div class="what"><div class="t">Closing Remarks</div><div class="sp">Ahmed Ghoneim</div></div></div>
+        <div class="row"><div class="time">15:10–15:20</div><div class="what"><div class="t">Closing Remarks</div><div class="sp">Mayada Magdy</div></div></div>
+      </div>
+    </div>
+
+    <p class="print-hint">Tip: when printing this page, all three days are included automatically.</p>
+  </div>
+</section>
+
+<!-- ======= VENUE ======= -->
+<section id="venue">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Venue</span>
+      <h2>Where to Find Us</h2>
+    </div>
+    <div class="venue-grid">
+      <div class="venue-card">
+        <div class="when">Day 1 · August 30</div>
+        <h3>Pre-Function Area, Grand Egyptian Museum</h3>
+        <p>The opening day takes place in the Pre-Function Area of the Grand Egyptian Museum, Giza.</p>
+      </div>
+      <div class="venue-card">
+        <div class="when">Days 2–3 · August 31 &amp; September 1</div>
+        <h3>GEM Conservation Centre (GEM-CC)</h3>
+        <p>The scientific sessions, poster session, and lab tour take place at the Grand Egyptian Museum Conservation Centre, adjacent to the museum.</p>
+      </div>
+    </div>
+    <a class="map-link" href="https://maps.google.com/?q=Grand+Egyptian+Museum,+Giza,+Egypt" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Open the Grand Egyptian Museum in Google Maps
+    </a>
+  </div>
+</section>
+
+<!-- ======= REGISTRATION ======= -->
+<section id="registration">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:20px">
+      <span class="eyebrow">Registration</span>
+      <h2>Advance Registration Required</h2>
+    </div>
+    <p>Attendance is free of charge, but advance registration is required for all participants. To register, or for any inquiries about the symposium, please contact the GEM Training Centre by email.</p>
+    <div class="reg-box">
+      <a class="btn btn-primary" href="mailto:Gemtrainingcenter@gem.eg?subject=GEM-GHUB%20Symposium%202026%20%E2%80%94%20Registration">Register by Email</a>
+      <span class="email-pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Gemtrainingcenter@gem.eg</span>
+    </div>
+    <p class="reg-note">* The GEM-CC Lab Tour on Day 2 (conducted in English) additionally requires advance reservation.</p>
+  </div>
+</section>
+
+<!-- ======= POSTER ======= -->
+<section id="poster">
+  <div class="container">
+    <div class="poster-wrap">
+      <img class="poster-img" src="{{POSTER}}" alt="Official poster of the GEM-GHUB Symposium 2026 — Egypt-Japan: Two Decades of Cooperation, August 30 to September 1 at the Grand Egyptian Museum, showing two conservators examining a gilded artefact of Tutankhamun.">
+      <div class="poster-side">
+        <span class="eyebrow">Official Poster</span>
+        <h2>Spread the Word</h2>
+        <p>Download the official symposium poster and share it with colleagues, students, and anyone interested in conservation science, Egyptology, and Egypt–Japan cooperation.</p>
+        <div class="hero-actions" style="margin-top:22px">
+          <a class="btn btn-primary" href="{{POSTER}}" download="GEM-GHUB_Symposium_2026_Poster.jpg">Download Poster (JPG)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="f-title">GEM-GHUB Symposium 2026</div>
+        <div class="f-sub">Egypt–Japan: Two Decades of Cooperation</div>
+        <div class="org">Grand Egyptian Museum · GEM Conservation Centre (GEM-CC) · JICA</div>
+      </div>
+      <div>
+        <div class="f-title">Contact</div>
+        <div class="org"><a href="mailto:Gemtrainingcenter@gem.eg">Gemtrainingcenter@gem.eg</a></div>
+        <div class="org">August 30 – September 1, 2026 · Giza, Egypt</div>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 GEM-GHUB Symposium. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+function showDay(id, btn){
+  document.querySelectorAll('.day-panel').forEach(p => p.classList.toggle('active', p.id === id));
+  document.querySelectorAll('.tab-btn').forEach(b => b.setAttribute('aria-selected', b === btn ? 'true' : 'false'));
+}
+function toggleNav(btn){
+  const links = document.getElementById('navLinks');
+  const open = links.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+}
+document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+  document.getElementById('navLinks').classList.remove('open');
+}));
+</script>
+</body>
+</html>
